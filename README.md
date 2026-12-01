@@ -1,5 +1,7 @@
 # Sistema de Turnos
 
+[English](README.en.md) · [Español](README.md)
+
 Aplicación genérica de reservas para consultorios, odontología, psicología, veterinarias y peluquerías. C# / .NET 10, Windows Forms y SQL Server con ADO.NET. Incluye un modo cliente/servidor HTTPS para separar el acceso de los operadores del acceso a la base.
 
 ## Demo web interactiva
